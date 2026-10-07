@@ -1,0 +1,9 @@
+# BME1322 Assignment 1 —— 广义五子棋
+# 核心 AI (gomoku_ai.py) 与棋局逻辑 (gomoku_game.py) 只依赖 Python 标准库，
+# 无需安装任何第三方包。以下依赖仅用于图形界面与（可选的）结果绘图。
+
+# 图形界面：tkinter，Python 官方发行版自带（Anaconda 亦自带）
+# 若使用 Debian/Ubuntu 且缺少 tkinter：sudo apt install python3-tk
+
+# 可选：实验数据绘图（报告中的图表）
+# matplotlib>=3.5
