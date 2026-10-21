@@ -10,6 +10,7 @@
 | --- | --- | --- | --- | --- |
 | Assignment 0 | 用 AI 学 AI：建立个人 AI 工作流 | [assignment-0/](assignment-0/) | 已完成 | `assignment-zero` |
 | Assignment 1 | 广义五子棋与对抗搜索（MiniMax + Alpha-Beta） | [assignment1/](assignment1/) | 已完成 | `assignment-one` |
+| Assignment 2 | 手写数字识别：朴素贝叶斯与小型贝叶斯网络 | [assignment2/](assignment2/) | 已完成 | `assignment-two` |
 
 后续作业会依次添加到上表。
 
@@ -19,4 +20,4 @@
 - 作业报告放在对应目录下，文件名为 `README.md`，浏览该目录时可直接阅读
   （Assignment 1 的完整报告为 [assignment1/report.md](assignment1/report.md)，
   同目录的 `README.md` 为浏览入口与结果摘要）
-- 作业完成后在最终提交上打 tag（本仓库当前的 tag 为 `assignment-one`）
+- 作业完成后在最终提交上打 tag（本仓库当前的 tag 为 `assignment-two`）
